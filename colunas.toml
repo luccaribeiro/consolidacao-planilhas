@@ -1,0 +1,15 @@
+# Nomes que cada coluna pode ter nas planilhas recebidas.
+# A comparação ignora maiúsculas, acentos, pontuação e espaços extras:
+# "Nº Pedido", "nº pedido" e "N. PEDIDO" são o mesmo nome.
+# Para aceitar um layout novo, basta acrescentar o nome na lista da coluna certa.
+
+obrigatorias = ["pedido", "data", "valor"]
+
+[nomes]
+pedido = ["nº pedido", "n pedido", "num pedido", "numero do pedido", "cod venda", "codigo da venda", "id venda"]
+data = ["data da venda", "data venda", "dt venda", "dia"]
+valor = ["valor total", "vlr total", "total", "valor (r$)", "faturamento"]
+filial = ["loja", "unidade"]
+produto = ["descrição", "descricao do produto", "item"]
+quantidade = ["qtd", "qtde", "quant"]
+vendedor = ["vendedor(a)", "atendente"]
