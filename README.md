@@ -6,7 +6,9 @@
 
 **Resultado:** na demonstração, 18 arquivos em 4 layouts diferentes (1.610 linhas) são consolidados em cerca de 1 segundo. Cada linha lida termina em exatamente um lugar: válida, duplicada ou com problema. Se as contas não fecharem, o programa para com erro em vez de entregar um total errado.
 
-<!-- TODO: adicionar GIF da demonstração, prints das abas e link do vídeo -->
+![Demonstração: 18 planilhas em formatos diferentes viram um único Excel](docs/demo.gif)
+
+[Ver o vídeo completo](docs/demo.mp4).
 
 A rede de lojas, as filiais e todos os dados são fictícios.
 
@@ -20,6 +22,12 @@ A rede de lojas, as filiais e todos os dados são fictícios.
 | **Consolidado** | Todas as vendas válidas, já padronizadas, com o arquivo e a linha de origem |
 | **Problemas** | Cada linha descartada: arquivo, linha, coluna, valor original e motivo (data inválida, valor não numérico, campo obrigatório vazio, duplicado) |
 | **Arquivos** | Cada arquivo lido, com status e linhas lidas, válidas, duplicadas e com problema |
+
+| Resumo | Problemas |
+|---|---|
+| ![Aba Resumo](docs/resumo.png) | ![Aba Problemas](docs/problemas.png) |
+
+Imagens montadas com os dados reais da demo, para facilitar a leitura.
 
 ## Por que é confiável
 
